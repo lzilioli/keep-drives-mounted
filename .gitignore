@@ -1,0 +1,13 @@
+.DS_Store
+
+# Compiled applet — build locally with osacompile or Script Editor
+Keep Drives Mounted.app/
+*.scpt
+
+# Local config (never commit your real volume/server names)
+config.json
+
+# Claude Code
+.claude/*local*
+.claude/*.lock
+.claude/worktrees

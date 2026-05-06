@@ -1,0 +1,13 @@
+{
+  "idleSeconds": 30,
+  "volumes": [
+    {
+      "name": "Media",
+      "serverName": "homenas"
+    },
+    {
+      "name": "Backups",
+      "serverName": "homenas"
+    }
+  ]
+}
